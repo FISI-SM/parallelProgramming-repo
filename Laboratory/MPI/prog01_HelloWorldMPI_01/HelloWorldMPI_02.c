@@ -6,7 +6,7 @@
  Copyright   : Your copyright notice
  Description : Hello World using MPI
  Compile Command:
-    $ mpiCC -g -Wall -o HelloWorldMPI_02 HelloWorldMPI_02.cpp
+    $ mpiCC -g -Wall -o HelloWorldMPI_02 HelloWorldMPI_02.c
     $ mpiexec  ./HelloWorldMPI_02
     $ mpiexec -n 10 ./HelloWorldMPI_02
  ============================================================================
