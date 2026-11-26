@@ -35,3 +35,10 @@ core
 # Kernel modules
 *.ko
 
+# Ignorar archivos compilados de Erlang
+*.beam
+
+# Ignore image overweight
+*.ppm
+*.pgm
+
